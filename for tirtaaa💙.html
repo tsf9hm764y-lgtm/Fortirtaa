@@ -1,0 +1,352 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Tirta ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg,#ffd1dc,#ff9aaf,#ffc3a0);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    color: #713c50;
+}
+
+.container {
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.envelope {
+    cursor: pointer;
+    background: #fff7f8;
+    padding: 45px 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px #0002;
+    animation: pulse 2s infinite;
+}
+
+.envelope h1 {
+    color: #e75480;
+}
+
+.envelope .icon {
+    font-size: 75px;
+}
+
+.envelope p {
+    font-size: 14px;
+}
+
+@keyframes pulse {
+    50% { transform: scale(1.04); }
+}
+
+.letter {
+    display: none;
+    background: #fffaf5;
+    padding: 30px 23px;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px #0002;
+    animation: appear 1.5s ease;
+    text-align: left;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.letter h2 {
+    color: #e75480;
+    text-align: center;
+}
+
+.letter p {
+    font-size: 15px;
+}
+
+button {
+    border: none;
+    background: #e75480;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #c93e69;
+}
+
+.hidden {
+    display: none;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    animation: float 7s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.final {
+    display: none;
+    background: #fff7f8;
+    padding: 30px 20px;
+    border-radius: 20px;
+    margin-top: 20px;
+    animation: appear 1s;
+}
+
+.final h1 {
+    color: #e75480;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- AMPlOP -->
+
+<div class="envelope" id="envelope"
+onclick="openLetter()">
+
+<div class="icon">💌</div>
+
+<h1>For Tirta</h1>
+
+<p>You have a special message...</p>
+
+<button>Open My Letter ❤️</button>
+
+</div>
+
+
+<!-- ISI SURAT -->
+
+<div class="letter" id="letter">
+
+<h2>Hi, Tirta! 🌷</h2>
+
+<p>
+Hai Tirta, apa kabar?
+</p>
+
+<p>
+Aku nggak tahu kapan tepatnya semua ini dimulai,
+but I just need to say something...
+</p>
+
+<p>
+<b>I GOT A CRUSH ON YOU :)</b> ❤️
+</p>
+
+<p>
+Aku nggak maksa Tirta buat kasih feedback
+atau membalas perasaan aku.
+Aku cuma mau jujur dan menyampaikan
+apa yang selama ini aku rasakan.
+</p>
+
+<p>
+Maaf ya kalau lancang 😭
+Tapi kata orang, lebih baik diungkapkan
+daripada harus dipendam terus, kan? Hehehe.
+</p>
+
+<p>
+Ada banyak alasan yang sebenarnya
+nggak bisa dijelaskan satu per satu
+kenapa I have a crush on you.
+</p>
+
+<p>
+Besides the fact that you're beautiful,
+ada satu hal yang nggak pernah aku temui
+di orang lain when we first met.
+</p>
+
+<p>
+And that is <b>YOUR ATTITUDE.</b>
+</p>
+
+<p>
+Dari cara Tirta berbicara,
+bagaimana Tirta memperlakukan seseorang,
+dan bagaimana Tirta membawa diri,
+semuanya kelihatan banget.
+</p>
+
+<p>
+Honestly, hal kecil seperti itu
+justru yang membuat aku tertarik sama Tirta.
+Bukan cuma karena penampilan,
+tapi juga karena personality yang Tirta punya.
+</p>
+
+<p>
+Hehehe, mungkin Tirta nggak pernah sadar
+kalau hal-hal sederhana seperti itu
+bisa membuat seseorang tertarik.
+</p>
+
+<p>
+Aku juga nggak tahu bagaimana respons Tirta
+setelah membaca ini.
+But it's okay, really.
+</p>
+
+<p>
+Aku nggak ingin membuat Tirta merasa terbebani.
+Aku cuma ingin Tirta tahu
+kalau ada seseorang yang diam-diam
+mengagumi Tirta. ❤️
+</p>
+
+<p>
+And that person is me.
+</p>
+
+<center>
+<button onclick="showFinal()">
+One Last Thing... 💗
+</button>
+</center>
+
+</div>
+
+
+<!-- PERTANYAAN AKHIR -->
+
+<div class="final" id="final">
+
+<h1>So, Tirta... 🥺</h1>
+
+<p>
+Would you let me get to know you better?
+</p>
+
+<p>
+No pressure, no expectations.
+I just want to know you more,
+slowly and genuinely.
+</p>
+
+<h2>Can I? ❤️</h2>
+
+<button onclick="answerYes()">
+Of course! 💗
+</button>
+
+<button onclick="answerNo()">
+Maybe later 🌷
+</button>
+
+<div id="response"></div>
+
+</div>
+
+</div>
+
+
+<script>
+
+function openLetter() {
+
+document.getElementById("envelope").style.display="none";
+
+document.getElementById("letter").style.display="block";
+
+}
+
+// Bagian terakhir
+
+function showFinal() {
+
+document.getElementById("letter").style.display="none";
+
+document.getElementById("final").style.display="block";
+
+}
+
+// Jawaban
+
+function answerYes() {
+
+document.getElementById("response").innerHTML =
+"<h3>YAAAAAY! 🥹❤️</h3><p>Thank you, Tirta! I hope this is the beginning of something beautiful. Let's get to know each other better. Hehehe 💗</p>";
+
+}
+
+function answerNo() {
+
+document.getElementById("response").innerHTML =
+"<h3>It's okay, Tirta 🤍</h3><p>Thank you for reading my little letter. Whatever your answer is, I respect your feelings. At least now you know what I've been wanting to say. ❤️</p>";
+
+}
+
+// Animasi hati
+
+function createHeart() {
+
+const heart = document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(15+Math.random()*20)+"px";
+
+heart.style.animationDuration=(4+Math.random()*5)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>heart.remove(),9000);
+
+}
+
+setInterval(createHeart,600);
+
+</script>
+
+</body>
+</html>
+```
